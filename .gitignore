@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物（skill 只提交源码，不提交测试输出）
+*.pdf
+*.dxf
+*.dwg
+*.png
+*.jpg
+out/
+output/
+tmp/
+.tmp/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
