@@ -1,9 +1,9 @@
 # 工具链与历史坑（来自 2026-11-02 / 11-17 实战）
 
-## 绝对路径
+## 转换器与依赖
 
 - LibreDWG：`C:/temp/rorox_dwg/dwg2dxf.exe`（`-m` minimal 模式关键）
-- ODA File Converter：`C:/Users/TinaD/.workbuddy/tools/ODAFileConverter/ODAFileConverter.exe`
+- ODA File Converter（示例路径，请按本机安装位置核对）　`%USERPROFILE%\.workbuddy\tools\ODAFileConverter\ODAFileConverter.exe`
 - Python 依赖：ezdxf / matplotlib / pymupdf / numpy / lxml（pypi.org 直连可装，清华镜像被拦）
 
 ## 核心原则
